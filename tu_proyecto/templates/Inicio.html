@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Clasificador de Residuos</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+  <h1>Clasificador de Residuos</h1>
+  
+  <form id="formulario" enctype="multipart/form-data">
+    <input type="file" name="file" id="file" required>
+    <button type="submit">Subir y Predecir</button>
+  </form>
+
+  <!-- Vista previa de la imagen -->
+  <img id="imagenSubida" src="" alt="Vista previa" style="display:none; max-width:300px; margin-top:20px;">
+
+  <div id="resultado">
+    <p>Producto: <input type="text" id="producto" readonly></p>
+    <p>Predicción: <input type="text" id="prediccion" readonly></p>
+    <p>Orgánico: <input type="text" id="organico" readonly></p>
+    <p>Inorgánico: <input type="text" id="inorganico" readonly></p>
+    <p>No reconocido: <input type="text" id="no_reconocido" readonly></p>
+    <p>T_organico_inorganico: <input type="text" id="T_organico_inorganico" readonly></p>
+    <p>P_organico_inorganico: <input type="text" id="P_organico_inorganico" readonly></p>
+    <p>T_organico_no_reconocido: <input type="text" id="T_organico_no_reconocido" readonly></p>
+    <p>P_organico_no_reconocido: <input type="text" id="P_organico_no_reconocido" readonly></p>
+    <p>T_inorganico_no_reconocido: <input type="text" id="T_inorganico_no_reconocido" readonly></p>
+    <p>P_inorganico_no_reconocido: <input type="text" id="P_inorganico_no_reconocido" readonly></p>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
